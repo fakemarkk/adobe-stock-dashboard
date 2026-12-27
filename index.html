@@ -1,0 +1,651 @@
+<!DOCTYPE html>
+<html lang="th" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Adobe Stock Studio</title>
+<meta name="description" content="แดชบอร์ดผลรีวิวและยอดขาย Adobe Stock">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#0f131c">
+<meta name="color-scheme" content="dark light">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black">
+<meta name="apple-mobile-web-app-title" content="Stock Studio">
+<meta name="format-detection" content="telephone=no">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='15' fill='%23111622'/%3E%3Crect x='13' y='35' width='10' height='16' rx='3' fill='%2310b39b' opacity='.55'/%3E%3Crect x='27' y='25' width='10' height='26' rx='3' fill='%2310b39b' opacity='.8'/%3E%3Crect x='41' y='13' width='10' height='38' rx='3' fill='%23e8bd63'/%3E%3C/svg%3E">
+<link rel="apple-touch-icon" href="data:image/png;base64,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">
+<script>
+(function(){
+  var t = 'dark';
+  try { t = localStorage.getItem('ass-theme') || 'dark'; } catch (e) {}
+  if (t !== 'light') t = 'dark';
+  document.documentElement.setAttribute('data-theme', t);
+  document.querySelector('meta[name="theme-color"]').setAttribute('content', t === 'light' ? '#f3f4f8' : '#0f131c');
+})();
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Noto+Sans+Thai:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap">
+<style>
+:root{
+  --bg:#0f131c; --bg-glow-a:rgba(16,179,155,.13); --bg-glow-b:rgba(91,141,239,.10);
+  --surface:#171c28; --surface-2:#1d2331; --surface-3:#262d3d;
+  --line:rgba(255,255,255,.08); --line-2:rgba(255,255,255,.15);
+  --ink:#eef1f7; --ink-2:#bcc3d3; --ink-3:#8d95a8;
+  --pass:#10b39b; --fail:#d84a4a; --wait:#5b8def;
+  --pass-ink:#4fd6bf; --fail-ink:#f28b8b; --wait-ink:#93b4f7;
+  --gold:#e8bd63; --gold-soft:rgba(232,189,99,.13);
+  --similar:#7c74e8; --quality:#d9702f; --other:#8d95a8;
+  --header:rgba(15,19,28,.82);
+  --shadow:0 1px 0 rgba(255,255,255,.04) inset,0 14px 34px -22px rgba(0,0,0,.8);
+  color-scheme:dark;
+}
+:root[data-theme="light"]{
+  --bg:#f3f4f8; --bg-glow-a:rgba(0,137,123,.10); --bg-glow-b:rgba(47,111,208,.08);
+  --surface:#ffffff; --surface-2:#f6f7fa; --surface-3:#e9ebf1;
+  --line:rgba(20,28,48,.09); --line-2:rgba(20,28,48,.17);
+  --ink:#141a29; --ink-2:#424b60; --ink-3:#646d82;
+  --pass:#00897b; --fail:#d6434f; --wait:#2f6fd0;
+  --pass-ink:#00695e; --fail-ink:#b32a37; --wait-ink:#2458a8;
+  --gold:#875f0c; --gold-soft:rgba(186,135,24,.12);
+  --similar:#5b52d6; --quality:#d0661f; --other:#7a8296;
+  --header:rgba(243,244,248,.84);
+  --shadow:0 1px 2px rgba(20,28,48,.05),0 14px 30px -24px rgba(20,28,48,.35);
+  color-scheme:light;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{
+  font-family:"Plus Jakarta Sans","Noto Sans Thai",system-ui,-apple-system,"Segoe UI",sans-serif;
+  background:
+    radial-gradient(60rem 28rem at 8% -8%,var(--bg-glow-a),transparent 70%),
+    radial-gradient(50rem 26rem at 100% 0%,var(--bg-glow-b),transparent 70%),
+    var(--bg);
+  background-repeat:no-repeat;
+  color:var(--ink); line-height:1.55; font-size:15px; min-height:100vh;
+  -webkit-font-smoothing:antialiased; overflow-wrap:break-word;
+}
+.num{font-family:"JetBrains Mono",ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-variant-numeric:tabular-nums;letter-spacing:-.02em}
+button,input{font:inherit;color:inherit}
+button{cursor:pointer;background:none;border:0;-webkit-tap-highlight-color:transparent}
+:focus-visible{outline:2px solid var(--wait);outline-offset:2px}
+.wrap{max-width:1120px;margin:0 auto;padding-left:max(14px,env(safe-area-inset-left));padding-right:max(14px,env(safe-area-inset-right))}
+
+/* header */
+header{position:sticky;top:0;z-index:20;background:var(--header);-webkit-backdrop-filter:saturate(150%) blur(16px);backdrop-filter:saturate(150%) blur(16px);border-bottom:1px solid var(--line);padding-top:env(safe-area-inset-top)}
+.bar{display:flex;align-items:center;gap:10px;padding-top:10px;padding-bottom:6px}
+.logo{width:36px;height:36px;border-radius:11px;background:#111622;border:1px solid var(--line-2);display:flex;align-items:flex-end;justify-content:center;gap:3px;padding:8px;flex:none}
+.logo i{width:5px;border-radius:2px;background:#10b39b}
+.logo i:nth-child(1){height:40%;opacity:.55}
+.logo i:nth-child(2){height:65%;opacity:.85}
+.logo i:nth-child(3){height:100%;background:#e8bd63}
+.brand{min-width:0;flex:1}
+.brand h1{font-size:16px;font-weight:800;letter-spacing:-.02em;line-height:1.25;white-space:nowrap}
+.stamp{display:inline-flex;align-items:center;gap:6px;font-size:11px;color:var(--ink-3);white-space:nowrap}
+.stamp::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--pass);box-shadow:0 0 0 3px color-mix(in srgb,var(--pass) 22%,transparent)}
+.icon-btn{width:40px;height:40px;border-radius:12px;border:1px solid var(--line);background:var(--surface);display:grid;place-items:center;flex:none}
+.icon-btn svg{width:18px;height:18px}
+[data-theme="dark"] .i-moon,[data-theme="light"] .i-sun{display:none}
+nav{display:flex;gap:5px;overflow-x:auto;scrollbar-width:none;padding-bottom:9px}
+nav::-webkit-scrollbar{display:none}
+nav a{flex:1 0 auto;text-align:center;font-size:12.5px;font-weight:600;color:var(--ink-2);text-decoration:none;padding:4px 8px;border-radius:99px;border:1px solid var(--line);background:var(--surface)}
+@media (min-width:640px){nav a{flex:0 0 auto}}
+
+main{padding-top:14px;padding-bottom:calc(40px + env(safe-area-inset-bottom));display:grid;gap:14px;grid-template-columns:minmax(0,1fr)}
+main>*{scroll-margin-top:calc(108px + env(safe-area-inset-top));min-width:0}
+.card{background:linear-gradient(180deg,color-mix(in srgb,var(--surface) 96%,#fff 4%),var(--surface));border:1px solid var(--line);border-radius:18px;padding:16px;box-shadow:var(--shadow)}
+.head{display:flex;align-items:baseline;justify-content:space-between;gap:10px;margin-bottom:12px;flex-wrap:wrap}
+h2{font-size:15.5px;font-weight:700;letter-spacing:-.01em}
+.sub{font-size:12px;color:var(--ink-3)}
+.notice{border:1px solid color-mix(in srgb,var(--gold) 45%,transparent);background:var(--gold-soft);border-radius:12px;padding:8px 12px;font-size:12.5px}
+.notice[hidden]{display:none}
+
+/* KPI */
+.kpis{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.kpi{position:relative;overflow:hidden;padding:13px 14px 12px}
+.kpi::before{content:"";position:absolute;inset:0 0 auto 0;height:3px;background:var(--c)}
+.kpi .k{font-size:12.5px;color:var(--ink-2);font-weight:600;display:flex;align-items:center;gap:6px}
+.kpi .k b{width:17px;height:17px;border-radius:6px;display:grid;place-items:center;font-size:11px;background:color-mix(in srgb,var(--c) 18%,transparent);color:var(--t)}
+.kpi .v{font-size:clamp(30px,9.4vw,44px);font-weight:700;line-height:1.2;margin-top:3px}
+.kpi .v small{font-size:.5em;color:var(--ink-3);margin-left:1px}
+.kpi .f{font-size:11.5px;color:var(--ink-3)}
+.overall{grid-column:1/-1}
+.stack{display:flex;gap:2px;height:12px;border-radius:99px;overflow:hidden;background:var(--surface-3)}
+.stack i{display:block;min-width:0}
+.stack .p{background:var(--pass)} .stack .r{background:var(--fail)} .stack .w{background:var(--wait)}
+.legend{display:flex;flex-wrap:wrap;gap:4px 14px;margin-top:9px;font-size:12px;color:var(--ink-2)}
+.legend span{display:inline-flex;align-items:center;gap:6px}
+.legend i{width:9px;height:9px;border-radius:3px;background:var(--c)}
+.delta{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px;padding-top:12px;border-top:1px dashed var(--line-2);align-items:center;font-size:12.5px;color:var(--ink-2)}
+.pill{display:inline-flex;align-items:center;gap:5px;padding:2px 9px;border-radius:99px;background:var(--surface-2);border:1px solid var(--line);font-size:12px;font-weight:600;white-space:nowrap}
+.pill.p{color:var(--pass-ink);border-color:color-mix(in srgb,var(--pass) 40%,transparent)}
+.pill.r{color:var(--fail-ink);border-color:color-mix(in srgb,var(--fail) 40%,transparent)}
+.pill.g{color:var(--gold);border-color:color-mix(in srgb,var(--gold) 45%,transparent);background:var(--gold-soft)}
+.pill.w{color:var(--wait-ink);border-color:color-mix(in srgb,var(--wait) 40%,transparent)}
+
+/* latest */
+.latest{border-color:color-mix(in srgb,var(--wait) 34%,transparent);background:linear-gradient(150deg,color-mix(in srgb,var(--wait) 13%,var(--surface)),var(--surface) 62%)}
+.eyebrow{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;font-size:11.5px;font-weight:700;color:var(--wait-ink);margin-bottom:6px}
+.latest h2{font-size:17px;line-height:1.45;margin-bottom:10px}
+.latest ul{list-style:none;display:grid;gap:8px}
+.latest li{position:relative;padding-left:15px;font-size:13.5px;color:var(--ink-2)}
+.latest li::before{content:"";position:absolute;left:1px;top:.68em;width:6px;height:6px;border-radius:2px;background:var(--wait)}
+.foot{margin-top:12px;padding-top:10px;border-top:1px solid var(--line);font-size:11.5px;color:var(--ink-3)}
+
+/* sales */
+.sales{position:relative;overflow:hidden;border-color:color-mix(in srgb,var(--gold) 45%,transparent);
+  background:radial-gradient(22rem 12rem at 100% 0%,color-mix(in srgb,var(--gold) 20%,transparent),transparent 70%),linear-gradient(160deg,color-mix(in srgb,var(--pass) 17%,var(--surface)),var(--surface) 70%)}
+.money{display:flex;align-items:flex-end;justify-content:space-between;gap:12px;margin:2px 0 12px}
+.money .v{font-size:clamp(40px,13vw,54px);font-weight:700;line-height:1.05;color:var(--gold)}
+.money .d{text-align:right;font-size:12px;color:var(--ink-2);line-height:1.35}
+.money .d b{display:block;font-size:26px;color:var(--ink)}
+.sale-list{list-style:none;display:grid;gap:7px}
+.sale-list li{display:grid;grid-template-columns:30px minmax(0,1fr) auto;gap:10px;align-items:center;background:color-mix(in srgb,var(--surface) 72%,transparent);border:1px solid var(--line);border-radius:13px;padding:9px 11px}
+.medal{width:30px;height:30px;border-radius:50%;display:grid;place-items:center;font-size:12px;font-weight:700;color:var(--gold);background:var(--gold-soft);border:1px solid color-mix(in srgb,var(--gold) 40%,transparent)}
+.sale-list .t{font-size:13.5px;font-weight:700;line-height:1.35}
+.sale-list .m{font-size:11.5px;color:var(--ink-3)}
+.sale-list .a{font-size:15px;font-weight:700;color:var(--gold)}
+
+/* chart */
+.trend-hero{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;margin-bottom:6px}
+.trend-hero .v{font-size:25px;font-weight:700}
+.trend-hero .arrow{color:var(--ink-3)}
+.chart{position:relative;width:100%;touch-action:pan-y;outline-offset:4px}
+.chart svg{display:block;width:100%;overflow:visible}
+.chart .grid{stroke:var(--line);stroke-width:1}
+.chart .tick{fill:var(--ink-3);font-size:10px;font-family:"JetBrains Mono",ui-monospace,monospace}
+.readout{margin-top:8px;background:var(--surface-2);border:1px solid var(--line);border-radius:12px;padding:8px 12px;font-size:12.5px;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;min-height:58px;align-content:center}
+.readout strong{display:block;font-size:13px}
+.readout .r-side{text-align:right;margin-left:auto}
+.readout span{color:var(--ink-3)}
+.key-line{display:inline-block;width:16px;height:3px;border-radius:2px;background:var(--pass);vertical-align:middle;margin-right:6px}
+.key-dot{display:inline-block;width:8px;height:8px;border-radius:50%;border:2px solid var(--wait);vertical-align:middle;margin-right:6px}
+
+/* rejects */
+.reasons{display:grid;gap:13px}
+.reason .top{display:flex;justify-content:space-between;gap:10px;font-size:13.5px;margin-bottom:5px}
+.reason .top em{font-style:normal;color:var(--ink-3);font-size:12px;margin-left:6px}
+.meter{height:9px;border-radius:99px;background:var(--surface-3);overflow:hidden}
+.meter i{display:block;height:100%;border-radius:99px;min-width:4px;background:var(--c)}
+
+/* styles */
+.styles{display:grid;gap:9px}
+.style{background:var(--surface-2);border:1px solid var(--line);border-radius:13px;padding:11px 12px}
+.style .top{display:flex;justify-content:space-between;gap:10px;align-items:flex-start}
+.style h3{font-size:13.5px;font-weight:700;line-height:1.45}
+.style .rate{font-size:19px;font-weight:700;line-height:1.2;white-space:nowrap}
+.style .meter{height:6px;margin:7px 0 6px}
+.style .info{display:flex;flex-wrap:wrap;gap:4px 8px;align-items:center;font-size:12px;color:var(--ink-3);margin-top:4px}
+.style .info b{color:var(--ink-2);font-weight:600}
+.badge{display:inline-block;font-size:10.5px;font-weight:700;padding:1px 8px;border-radius:99px;margin-left:6px;vertical-align:1px;white-space:nowrap}
+.badge.proven{color:var(--pass-ink);background:color-mix(in srgb,var(--pass) 16%,transparent)}
+.badge.selling{color:var(--gold);background:var(--gold-soft);border:1px solid color-mix(in srgb,var(--gold) 40%,transparent)}
+.badge.caution{color:var(--fail-ink);background:color-mix(in srgb,var(--fail) 14%,transparent)}
+
+/* sets */
+.chips{display:flex;gap:5px;flex-wrap:wrap}
+.chip{flex:1 0 auto;white-space:nowrap;font-size:12px;font-weight:600;padding:6px 8px;border-radius:99px;border:1px solid var(--line);background:var(--surface-2);color:var(--ink-2)}
+.chip[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:var(--bg)}
+.tools{display:flex;gap:8px;margin-top:9px}
+.search{flex:1;min-width:0;height:40px;border-radius:12px;border:1px solid var(--line);background:var(--surface-2);padding:0 12px;font-size:16px}
+.search::placeholder{color:var(--ink-3);font-size:13.5px}
+.sort{height:40px;padding:0 12px;border-radius:12px;border:1px solid var(--line);background:var(--surface-2);font-size:12.5px;font-weight:600;white-space:nowrap}
+.count{font-size:12px;color:var(--ink-3);margin:10px 0 7px}
+.set-list{list-style:none;display:grid;gap:7px;grid-template-columns:minmax(0,1fr)}
+.set{background:var(--surface-2);border:1px solid var(--line);border-radius:13px;padding:10px 12px}
+.set .top{display:flex;justify-content:space-between;gap:10px;align-items:flex-start}
+.set .title{font-size:13.5px;line-height:1.45;min-width:0}
+.set .title b{font-weight:800;margin-right:6px;white-space:nowrap}
+.set .title span{color:var(--ink-2)}
+.set .pct{font-size:15px;font-weight:700;white-space:nowrap}
+.set .pct.waiting{font-size:11.5px;font-family:inherit;color:var(--wait-ink)}
+.set .stack{height:7px;margin:7px 0 6px}
+.set .nums{display:flex;flex-wrap:wrap;gap:2px 12px;font-size:11.5px;color:var(--ink-3)}
+.set .nums b{font-weight:700}
+.p-t{color:var(--pass-ink)} .r-t{color:var(--fail-ink)} .w-t{color:var(--wait-ink)}
+.more{width:100%;margin-top:10px;height:42px;border-radius:12px;border:1px dashed var(--line-2);font-size:13px;font-weight:600;color:var(--ink-2)}
+.more[hidden]{display:none}
+.empty{text-align:center;color:var(--ink-3);padding:22px 0;font-size:13px}
+
+/* plan */
+.plan{list-style:none;display:grid;gap:8px;grid-template-columns:minmax(0,1fr)}
+.plan li{display:grid;grid-template-columns:28px minmax(0,1fr);gap:11px;align-items:start;background:var(--surface-2);border:1px solid var(--line);border-radius:13px;padding:11px 12px;font-size:13.5px}
+.plan .n{width:28px;height:28px;border-radius:9px;display:grid;place-items:center;font-size:12.5px;font-weight:700;border:1.5px solid var(--line-2);color:var(--ink-2)}
+.plan li:first-child{border-color:color-mix(in srgb,var(--fail) 40%,transparent)}
+.plan li:first-child .n{border-color:var(--fail);color:var(--fail-ink)}
+
+.note-end{text-align:center;font-size:11.5px;color:var(--ink-3);padding-top:4px}
+
+@media (min-width:640px){
+  .card{padding:20px}
+  .kpis{grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+  .kpi{padding:16px 18px}
+  .set-list,.plan{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .chip{flex:0 0 auto;padding:6px 14px}
+}
+@media (min-width:920px){
+  main{grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;align-items:start}
+  .wide{grid-column:1/-1}
+  .brand{display:flex;align-items:center;gap:14px}
+  .brand h1{font-size:18px}
+  .stamp{font-size:12px}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap bar">
+    <div class="logo" aria-hidden="true"><i></i><i></i><i></i></div>
+    <div class="brand">
+      <h1>Adobe Stock Studio</h1>
+      <span class="stamp" id="stamp">กำลังโหลด…</span>
+    </div>
+    <button class="icon-btn" id="theme" type="button" aria-label="สลับโหมดมืด/สว่าง" title="สลับโหมดมืด/สว่าง">
+      <svg class="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+      <svg class="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+    </button>
+  </div>
+  <nav class="wrap" aria-label="ไปยังส่วนต่าง ๆ">
+    <a href="#overview">ภาพรวม</a><a href="#sales">รายได้</a><a href="#trend">กราฟ</a><a href="#styles">สไตล์</a><a href="#sets">ชุดงาน</a><a href="#plan">แผน</a>
+  </nav>
+</header>
+
+<main class="wrap">
+  <div class="notice wide" id="notice" role="status" hidden></div>
+
+  <section class="wide" id="overview" aria-label="ตัวเลขหลัก">
+    <div class="kpis" id="kpis"></div>
+  </section>
+
+  <section class="card latest" id="latest"></section>
+  <section class="card sales" id="sales"></section>
+
+  <section class="card wide" id="trend">
+    <div class="head"><h2>อัตราผ่านสะสมตามลำดับชุด</h2><span class="sub" id="trendRange"></span></div>
+    <div class="trend-hero" id="trendHero"></div>
+    <div class="chart" id="chart" tabindex="0" role="img" aria-label="กราฟอัตราผ่าน"></div>
+    <div class="readout" id="readout" aria-live="polite"></div>
+    <div class="legend">
+      <span><b class="key-line"></b>อัตราผ่านสะสม</span>
+      <span><b class="key-dot"></b>อัตราผ่านเฉพาะชุดนั้น</span>
+      <span>แตะหรือลากบนกราฟเพื่อดูทีละชุด</span>
+    </div>
+  </section>
+
+  <section class="card" id="rejects"></section>
+  <section class="card" id="styles"></section>
+
+  <section class="card wide" id="sets">
+    <div class="head"><h2>ผลแยกตามชุด</h2><span class="sub" id="setRange"></span></div>
+    <div class="chips" id="filters" role="group" aria-label="ตัวกรองชุดงาน">
+      <button type="button" class="chip" data-f="all" aria-pressed="true">ทั้งหมด</button>
+      <button type="button" class="chip" data-f="pending" aria-pressed="false">รอรีวิว</button>
+      <button type="button" class="chip" data-f="good" aria-pressed="false">ผ่าน ≥70%</button>
+      <button type="button" class="chip" data-f="recent" aria-pressed="false">ล่าสุด 10 ชุด</button>
+    </div>
+    <div class="tools">
+      <input class="search" id="q" type="search" placeholder="ค้นหา เช่น Set 27, ระบายสี" aria-label="ค้นหาชุดงาน" autocomplete="off">
+      <button type="button" class="sort" id="sort">↓ ล่าสุดก่อน</button>
+    </div>
+    <div class="count" id="count" aria-live="polite"></div>
+    <ul class="set-list" id="setList"></ul>
+    <button type="button" class="more" id="more" hidden></button>
+  </section>
+
+  <section class="card wide" id="plan"></section>
+
+  <p class="note-end wide" id="endNote"></p>
+</main>
+
+<noscript><p style="padding:20px;text-align:center">ต้องเปิด JavaScript เพื่อแสดงแดชบอร์ด</p></noscript>
+
+<!-- สำเนาสำรองของ data.json สำหรับเปิดแบบ offline/local (หน้าเว็บจะใช้ data.json ก่อนเสมอ) -->
+<script type="application/json" id="fallback-data">{"schemaVersion":1,"updatedAt":"2026-12-27 09:15 น. (เวลาไทย)","summary":{"accepted":191,"rejected":145,"inReview":17,"decided":336,"totalSubmitted":353,"acceptanceRate":56.8,"newTab":20,"delta":{"since":"23 ธ.ค.","accepted":8,"rejected":4},"recentDelta":"ตั้งแต่ 23 ธ.ค. ผ่านเพิ่ม 8 / ไม่ผ่านเพิ่ม 4 / ยอดขายรวม 4 ($2.62)","portfolioNote":"ยืนยันจาก Portfolio All (191) ณ 27 ธ.ค. 2026 (เวลาไทย) | แท็บ New 20 รูป"},"latestUpdate":{"date":"27 ธ.ค. 2026 เวลา 09:15 น.","headline":"ยังไม่มีผลตัดสินใหม่ แต่ Set 29 เข้ารีวิวแล้ว 15 รูป","details":["รอรีวิวรวม 17 รูป: Set 29 จำนวน 15 รูป (s29_03, s29_05, s29_06, s29_07, s29_09, s29_11–s29_20) บวก s27_01 และ s27_04","ส่วน Set 29 ที่ยังไม่อยู่ในคิวรีวิว: s29_01, s29_02, s29_04, s29_08, s29_10","แท็บ New เหลือ 20 รูป (รูประบายสี s28_07–s28_11 พักไว้ก่อน อย่าเพิ่ง Submit เพราะความละเอียดยังต่ำ)"]},"sales":{"totalDownloads":4,"totalRevenue":2.62,"items":[{"rank":1,"code":"set14_15","title":"Baby Hippo Coloring Page","amount":0.99,"tag":"หน้าระบายสี"},{"rank":2,"code":"set15_16","title":"Alopecia Areata Scalp Close-up","amount":0.33,"tag":"ผิวหนังคลินิก"},{"rank":3,"code":"set16","title":"Philippine Tarsier","amount":0.99,"tag":"Flow ทดลอง"},{"rank":4,"code":"set19","title":"Hoa Mai Blossoms","amount":0.31,"tag":"พืช/เทศกาล"}]},"rejectReasons":{"total":145,"items":[{"label":"คล้ายภาพที่มีอยู่แล้ว","count":83,"key":"similar"},{"label":"คุณภาพไม่ผ่าน","count":61,"key":"quality"},{"label":"รับไฟล์ไม่ได้ (X)","count":1,"key":"file_error"}],"note":"X อ่านว่าเป็น set07_08 ที่เคยลง Similar ไว้ — ไม่นับเป็นรูปใหม่"},"styles":{"asOf":"25 ธ.ค.","items":[{"name":"ฉาก 3D Blender","stat":"ผ่าน 28/31","detail":"3D เทศกาล 25/28","rate":90.3,"status":"proven"},{"name":"อาหาร/ขนม Flow","stat":"ผ่าน 54/61","detail":"เน้นเมนูหายาก + มือทำ","rate":88.5,"status":"proven"},{"name":"พืชหายาก Flow","stat":"ผ่าน 21 ตก 5","detail":"รีเมก r1 ผ่าน 4/4 · แพตเทิร์นพักไว้","rate":80.8,"status":"proven"},{"name":"ภาพผิวหนังคลินิก Flow/Firefly","stat":"ทำยอดขายที่ 2 แล้ว!","detail":"ผมร่วงเป็นหย่อม (Alopecia Areata)","rate":null,"status":"selling"},{"name":"หน้าระบายสี","stat":"ผ่าน 9 ตก 10","detail":"ทำยอดขายแรกแล้ว! (ฮิปโปถือลูกโป่ง)","rate":47.4,"status":"selling"},{"name":"สัตว์ป่า Flow","stat":"ล่าสุดโอคาพี Similar","detail":"เลี่ยงหมวดแม่ล้น","rate":null,"status":"caution"}]},"sets":[{"label":"Set 01","name":"ภาพสมจริง","sent":10,"passed":0,"rejected":10,"pending":0},{"label":"Set 02","name":"สยองขวัญ + texture","sent":10,"passed":2,"rejected":8,"pending":0},{"label":"Set 03","name":"ทดสอบซ้ำตอนพลบค่ำ","sent":2,"passed":0,"rejected":2,"pending":0},{"label":"Set 04","name":"กราฟิก/พาสเทล","sent":12,"passed":1,"rejected":11,"pending":0},{"label":"Set 05","name":"พาสเทล/สติกเกอร์","sent":10,"passed":2,"rejected":8,"pending":0},{"label":"Set 06","name":"ควัน/กระดาษ","sent":5,"passed":0,"rejected":5,"pending":0},{"label":"Set 07","name":"โฮลี/ฝน/ฟ้า + Firefly","sent":10,"passed":1,"rejected":9,"pending":0},{"label":"Set 08","name":"สติกเกอร์/ทราย + Firefly","sent":10,"passed":5,"rejected":5,"pending":0},{"label":"Set 09","name":"เทศกาล/ไอโซเมตริก","sent":8,"passed":4,"rejected":4,"pending":0},{"label":"Set 10+10b","name":"สติกเกอร์/ไอโซ","sent":17,"passed":6,"rejected":11,"pending":0},{"label":"Set 10c","name":"ภาพจริง + Firefly","sent":5,"passed":2,"rejected":3,"pending":0},{"label":"Set 11","name":"ภาพจริง/สติกเกอร์","sent":11,"passed":3,"rejected":8,"pending":0},{"label":"Set 12","name":"สไตล์ใหม่ ส่งครบ 10","sent":10,"passed":7,"rejected":3,"pending":0},{"label":"Set 13","name":"สิวแก้ม/กราม Firefly","sent":2,"passed":2,"rejected":0,"pending":0},{"label":"Set 14","name":"สติกเกอร์/Blender/ผิว","sent":16,"passed":9,"rejected":7,"pending":0},{"label":"Set 15","name":"Blender/แพตเทิร์น/ผิว","sent":17,"passed":13,"rejected":4,"pending":0},{"label":"Set 16","name":"Flow ภาพจริง ทดลอง","sent":5,"passed":5,"rejected":0,"pending":0},{"label":"Set 17","name":"เทศกาล/อาหาร/สัตว์","sent":15,"passed":10,"rejected":5,"pending":0},{"label":"รีทราย r1","name":"27 พ.ย.","sent":4,"passed":2,"rejected":2,"pending":0},{"label":"Set 18","name":"ขนม/อาหาร + 3D","sent":20,"passed":17,"rejected":3,"pending":0},{"label":"Set 19","name":"ขนม Tet/สัตว์ทะเล","sent":20,"passed":14,"rejected":6,"pending":0},{"label":"Set 20","name":"ขนมเทศกาล/พืช","sent":12,"passed":9,"rejected":3,"pending":0},{"label":"Set 21","name":"ขนมมือทำ/พืชหายาก","sent":15,"passed":10,"rejected":5,"pending":0},{"label":"Set 22","name":"ขนมเทศกาลหายาก/ทะเล/3D","sent":10,"passed":6,"rejected":4,"pending":0},{"label":"รีเมก r1","name":"10 ธ.ค.","sent":4,"passed":4,"rejected":0,"pending":0},{"label":"Set 23","name":"พืชหายาก/ขนม/3D ตรุษจีน","sent":10,"passed":7,"rejected":3,"pending":0},{"label":"Set 24","name":"ขนมเทศกาล/พืช/3D","sent":19,"passed":16,"rejected":3,"pending":0},{"label":"Set 25","name":"ขนม/พืช/สัตว์/3D","sent":14,"passed":11,"rejected":3,"pending":0},{"label":"Set 26","name":"ระบายสี/ขนม/สัตว์/3D","sent":15,"passed":10,"rejected":5,"pending":0},{"label":"Set 27","name":"ระบายสี/ผิว/3D","sent":15,"passed":9,"rejected":4,"pending":2},{"label":"Set 28","name":"ผิว/ระบายสี/ขนม/3D","sent":5,"passed":4,"rejected":1,"pending":0},{"label":"Set 29","name":"","sent":15,"passed":0,"rejected":0,"pending":15}],"nextPlan":["ห้ามเจนรูปที่ถูกปฏิเสธเอง รอคำสั่งชัดเจนก่อน (กำชับ 27 พ.ย.)","ต่อยอด 2 แนวที่ขายได้จริงแล้ว: ภาพผิวหนังคลินิก Flow + หน้าระบายสี (ต้นฉบับ 4K ขึ้นไป)","สัตว์ป่า Flow: เลิกพอร์ตเทรตสัตว์ในหมวดแม่ล้น (นกอินทรีเกาะกิ่ง/ตัวนิ่ม 20k+)","Blender 3D: เน้นฉากสถาปัตย์/แท่นบูชา/ลานวัด/โคมไฟ ห้ามปั้นโคลสอัปอาหาร","อาหาร Flow: เลือกเมนูที่ Adobe มีน้อยก่อนใส่มือ ไม่ทำท่าลอก/ดึง/ยืด","รีทรายได้แค่ 1 ครั้ง ตก Quality ซ้ำ = เลิกคอนเซปต์นั้น","พืช: เลี่ยงไม้ประดับทั่วไป ใส่ชื่อสถานที่จริง / เลิกภาพถ่ายสัตว์ทะเลและแพตเทิร์น"]}</script>
+
+<script>
+(function () {
+  'use strict';
+
+  var $ = function (id) { return document.getElementById(id); };
+  var THAI_MONTHS = ['ม.ค.','ก.พ.','มี.ค.','เม.ย.','พ.ค.','มิ.ย.','ก.ค.','ส.ค.','ก.ย.','ต.ค.','พ.ย.','ธ.ค.'];
+  var PAGE = 8;
+  var DATA = null;
+  var state = { filter: 'all', q: '', newestFirst: true, expanded: false };
+
+  function esc(v) {
+    return String(v == null ? '' : v).replace(/[&<>"']/g, function (c) {
+      return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c];
+    });
+  }
+  function num(v) { return Number(v) || 0; }
+  function money(v) { return '$' + num(v).toFixed(2); }
+  function pct(a, b) { return b > 0 ? a / b * 100 : null; }
+  function fmtPct(v) { return v == null ? '–' : v.toFixed(1) + '%'; }
+  function share(a, b) { return b > 0 ? Math.max(0, Math.min(100, a / b * 100)) : 0; }
+
+  /* ---------- sections ---------- */
+  function renderHeader(d) {
+    var m = /(\d{4})-(\d{2})-(\d{2})\s+(\d{2}:\d{2})/.exec(d.updatedAt || '');
+    $('stamp').textContent = m
+      ? 'อัปเดต ' + Number(m[3]) + ' ' + THAI_MONTHS[m[2] - 1] + ' ' + m[1] + ' · ' + m[4] + ' น. (ไทย)'
+      : 'อัปเดต ' + (d.updatedAt || '–');
+    $('stamp').title = d.updatedAt || '';
+  }
+
+  function stackBar(p, r, w, total, label) {
+    function seg(cls, v) { return v > 0 ? '<i class="' + cls + '" style="width:' + share(v, total) + '%"></i>' : ''; }
+    return '<div class="stack" role="img" aria-label="' + esc(label) + '">' + seg('p', p) + seg('r', r) + seg('w', w) + '</div>';
+  }
+
+  function renderKpis(d) {
+    var s = d.summary, dl = s.delta || {};
+    function card(c, t, icon, label, value, foot) {
+      return '<div class="card kpi" style="--c:' + c + ';--t:' + t + '"><div class="k"><b aria-hidden="true">' + icon + '</b>' + label +
+        '</div><div class="v num">' + value + '</div><div class="f">' + foot + '</div></div>';
+    }
+    var html =
+      card('var(--pass)', 'var(--pass-ink)', '✓', 'ผ่าน', esc(s.accepted), 'รูปใน Portfolio') +
+      card('var(--fail)', 'var(--fail-ink)', '✕', 'ถูก reject', esc(s.rejected), 'จากที่ตัดสินแล้ว ' + esc(s.decided) + ' รูป') +
+      card('var(--wait)', 'var(--wait-ink)', '◷', 'รอรีวิว', esc(s.inReview), 'ยังไม่มีผลตัดสิน') +
+      card('var(--gold)', 'var(--gold)', '%', 'อัตราผ่าน', num(s.acceptanceRate).toFixed(1) + '<small>%</small>', 'ผ่าน ÷ ที่ตัดสินแล้ว');
+
+    var total = num(s.totalSubmitted);
+    html += '<div class="card overall"><div class="head"><h2>ส่งตรวจทั้งหมด <span class="num">' + esc(s.totalSubmitted) + '</span> รูป</h2></div>' +
+      stackBar(num(s.accepted), num(s.rejected), num(s.inReview), total,
+        'ผ่าน ' + s.accepted + ' ไม่ผ่าน ' + s.rejected + ' รอรีวิว ' + s.inReview) +
+      '<div class="legend">' +
+      '<span><i style="--c:var(--pass)"></i>ผ่าน <b class="num">' + share(s.accepted, total).toFixed(1) + '%</b></span>' +
+      '<span><i style="--c:var(--fail)"></i>ไม่ผ่าน <b class="num">' + share(s.rejected, total).toFixed(1) + '%</b></span>' +
+      '<span><i style="--c:var(--wait)"></i>รอรีวิว <b class="num">' + share(s.inReview, total).toFixed(1) + '%</b></span>' +
+      '</div>' +
+      '<div class="delta">' +
+      (dl.since ? '<span>ตั้งแต่ ' + esc(dl.since) + '</span>' +
+        '<span class="pill p">ผ่านเพิ่ม <b class="num">' + esc(dl.accepted) + '</b></span>' +
+        '<span class="pill r">ไม่ผ่านเพิ่ม <b class="num">' + esc(dl.rejected) + '</b></span>' : '') +
+      '<span class="pill">แท็บ New <b class="num">' + esc(s.newTab) + '</b> รูป</span>' +
+      '</div></div>';
+    $('kpis').innerHTML = html;
+  }
+
+  function renderLatest(d) {
+    var u = d.latestUpdate || {}, s = d.summary;
+    $('latest').innerHTML =
+      '<div class="eyebrow"><span>● อัปเดตล่าสุด</span><span>' + esc(u.date) + '</span></div>' +
+      '<h2>' + esc(u.headline) + '</h2>' +
+      '<ul>' + (u.details || []).map(function (t) { return '<li>' + esc(t) + '</li>'; }).join('') + '</ul>' +
+      '<div class="foot">' + [s.recentDelta, s.portfolioNote].filter(Boolean).map(esc).join('<br>') + '</div>';
+  }
+
+  function renderSales(d) {
+    var s = d.sales || { items: [] };
+    $('sales').innerHTML =
+      '<div class="head"><h2>รายได้และยอดขายจริง</h2><span class="pill g">ขายได้แล้ว</span></div>' +
+      '<div class="money"><div><div class="v num">' + money(s.totalRevenue) + '</div><div class="sub">ค่าลิขสิทธิ์รวม (USD)</div></div>' +
+      '<div class="d"><b class="num">' + esc(s.totalDownloads) + '</b>ดาวน์โหลด</div></div>' +
+      '<ol class="sale-list">' + (s.items || []).map(function (i) {
+        return '<li><span class="medal num">' + esc(i.rank) + '</span><div><div class="t">' + esc(i.title) + '</div>' +
+          '<div class="m">' + esc(i.tag) + ' · <span class="num">' + esc(i.code) + '</span></div></div>' +
+          '<span class="a num">' + money(i.amount) + '</span></li>';
+      }).join('') + '</ol>';
+  }
+
+  function renderRejects(d) {
+    var r = d.rejectReasons || { items: [] };
+    var total = num(r.total);
+    var colors = { similar: 'var(--similar)', quality: 'var(--quality)' };
+    $('rejects').innerHTML =
+      '<div class="head"><h2>สาเหตุที่ถูก reject</h2><span class="sub">ทั้งหมด <span class="num">' + esc(total) + '</span> รูป</span></div>' +
+      '<div class="reasons">' + r.items.map(function (i) {
+        var p = share(i.count, total);
+        return '<div class="reason" style="--c:' + (colors[i.key] || 'var(--other)') + '"><div class="top"><span>' + esc(i.label) + '</span>' +
+          '<span><b class="num">' + esc(i.count) + '</b><em class="num">' + p.toFixed(1) + '%</em></span></div>' +
+          '<div class="meter"><i style="width:' + p + '%"></i></div></div>';
+      }).join('') + '</div>' +
+      (r.note ? '<div class="foot">หมายเหตุ: ' + esc(r.note) + '</div>' : '');
+  }
+
+  function renderStyles(d) {
+    var st = d.styles || { items: [] };
+    var labels = { proven: 'พิสูจน์แล้ว', selling: 'ขายได้แล้ว', caution: 'ระวัง' };
+    var colors = { proven: 'var(--pass)', selling: 'var(--gold)', caution: 'var(--fail)' };
+    $('styles').innerHTML =
+      '<div class="head"><h2>สไตล์ที่ผ่านรีวิว</h2><span class="sub">ข้อมูล ' + esc(st.asOf) + '</span></div>' +
+      '<div class="styles">' + st.items.map(function (i) {
+        var has = typeof i.rate === 'number';
+        return '<div class="style" style="--c:' + (colors[i.status] || 'var(--other)') + '"><div class="top"><h3>' + esc(i.name) +
+          (labels[i.status] ? '<span class="badge ' + esc(i.status) + '">' + labels[i.status] + '</span>' : '') + '</h3>' +
+          (has ? '<span class="rate num">' + i.rate.toFixed(1) + '%</span>' : '') + '</div>' +
+          (has ? '<div class="meter"><i style="width:' + share(i.rate, 100) + '%"></i></div>' : '') +
+          '<div class="info"><b>' + esc(i.stat) + '</b><span>' + esc(i.detail) + '</span></div></div>';
+      }).join('') + '</div>';
+  }
+
+  function renderPlan(d) {
+    var list = d.nextPlan || [];
+    $('plan').innerHTML =
+      '<div class="head"><h2>แผนรอบหน้า</h2><span class="sub"><span class="num">' + list.length + '</span> ข้อ</span></div>' +
+      '<ol class="plan">' + list.map(function (t, i) {
+        return '<li><span class="n num">' + (i + 1) + '</span><span>' + esc(t) + '</span></li>';
+      }).join('') + '</ol>';
+  }
+
+  /* ---------- trend chart ---------- */
+  function trendPoints(sets) {
+    var p = 0, r = 0, out = [];
+    sets.forEach(function (s) {
+      var decided = num(s.passed) + num(s.rejected);
+      if (!decided) return;
+      p += num(s.passed); r += num(s.rejected);
+      out.push({ set: s, cum: pct(p, p + r), own: pct(num(s.passed), decided), passed: p, decided: p + r });
+    });
+    return out;
+  }
+
+  function shortLabel(label) {
+    return String(label).replace(/^Set\s+/, '').replace(/^รี.*/, 'r1');
+  }
+
+  function renderChart() {
+    var box = $('chart'), pts = trendPoints(DATA.sets);
+    if (!pts.length) { box.innerHTML = '<div class="empty">ยังไม่มีผลตัดสิน</div>'; return; }
+    var first = pts[0], last = pts[pts.length - 1];
+    $('trendRange').textContent = first.set.label + ' – ' + last.set.label;
+    $('trendHero').innerHTML = '<span class="v num">' + fmtPct(first.cum).replace('.0%', '%') + '</span><span class="arrow">→</span>' +
+      '<span class="v num p-t">' + fmtPct(last.cum) + '</span><span class="sub">ผ่าน ' + last.passed + ' จาก ' + last.decided + ' รูปที่ตัดสินแล้ว</span>';
+    box.setAttribute('aria-label', 'อัตราผ่านสะสมจาก ' + fmtPct(first.cum) + ' ที่ ' + first.set.label + ' เป็น ' + fmtPct(last.cum) + ' ที่ ' + last.set.label);
+
+    var W = Math.max(260, box.clientWidth), H = W < 600 ? 210 : 260;
+    var m = { l: 34, r: 10, t: 16, b: 22 };
+    var iw = W - m.l - m.r, ih = H - m.t - m.b, n = pts.length;
+    function x(i) { return m.l + (n === 1 ? iw / 2 : 5 + i * (iw - 10) / (n - 1)); }
+    function y(v) { return m.t + ih - v / 100 * ih; }
+
+    var g = '';
+    [0, 25, 50, 75, 100].forEach(function (v) {
+      g += '<line class="grid" x1="' + m.l + '" x2="' + (W - m.r) + '" y1="' + y(v) + '" y2="' + y(v) + '"/>' +
+        '<text class="tick" x="' + (m.l - 7) + '" y="' + (y(v) + 3.5) + '" text-anchor="end">' + v + '%</text>';
+    });
+    var every = Math.max(1, Math.ceil(34 / ((iw - 10) / Math.max(1, n - 1))));
+    pts.forEach(function (p, i) {
+      var isLast = i === n - 1;
+      if (isLast || (i % every === 0 && n - 1 - i >= every)) {
+        g += '<text class="tick" x="' + x(i) + '" y="' + (H - 6) + '" text-anchor="' + (isLast ? 'end' : 'middle') + '">' + esc(shortLabel(p.set.label)) + '</text>';
+      }
+    });
+
+    var line = pts.map(function (p, i) { return (i ? 'L' : 'M') + x(i).toFixed(1) + ' ' + y(p.cum).toFixed(1); }).join('');
+    var area = line + 'L' + x(n - 1).toFixed(1) + ' ' + y(0) + 'L' + x(0).toFixed(1) + ' ' + y(0) + 'Z';
+    var dots = pts.map(function (p, i) {
+      return '<circle cx="' + x(i).toFixed(1) + '" cy="' + y(p.own).toFixed(1) + '" r="' + (W < 600 ? 2.6 : 3.6) + '" style="fill:var(--surface);stroke:var(--wait);stroke-width:1.6"/>';
+    }).join('');
+
+    box.innerHTML =
+      '<svg viewBox="0 0 ' + W + ' ' + H + '" height="' + H + '" aria-hidden="true">' +
+      '<defs><linearGradient id="fill" x1="0" y1="0" x2="0" y2="1"><stop offset="0" style="stop-color:var(--pass);stop-opacity:.3"/><stop offset="1" style="stop-color:var(--pass);stop-opacity:0"/></linearGradient></defs>' +
+      g + '<path d="' + area + '" fill="url(#fill)"/>' + dots +
+      '<path d="' + line + '" fill="none" style="stroke:var(--pass)" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>' +
+      '<circle cx="' + x(n - 1) + '" cy="' + y(last.cum) + '" r="5" style="fill:var(--pass);stroke:var(--surface);stroke-width:2"/>' +
+      '<line id="cross" y1="' + m.t + '" y2="' + (m.t + ih) + '" style="stroke:var(--line-2);stroke-width:1" visibility="hidden"/>' +
+      '<circle id="hOwn" r="5" style="fill:var(--wait);stroke:var(--surface);stroke-width:2" visibility="hidden"/>' +
+      '<circle id="hCum" r="5.5" style="fill:var(--pass);stroke:var(--surface);stroke-width:2" visibility="hidden"/>' +
+      '</svg>';
+
+    var current = n - 1;
+    function show(i, marks) {
+      current = Math.max(0, Math.min(n - 1, i));
+      var p = pts[current];
+      $('readout').innerHTML =
+        '<div><strong>' + esc(p.set.label) + (p.set.name ? ' · ' + esc(p.set.name) : '') + '</strong><span>ชุดนี้ผ่าน ' + esc(p.set.passed) + ' ตก ' + esc(p.set.rejected) +
+        (num(p.set.pending) ? ' รอ ' + esc(p.set.pending) : '') + ' (' + fmtPct(p.own) + ')</span></div>' +
+        '<div class="r-side"><strong class="num p-t">' + fmtPct(p.cum) + '</strong><span>สะสม</span></div>';
+      var vis = marks ? 'visible' : 'hidden';
+      var cross = box.querySelector('#cross'), a = box.querySelector('#hOwn'), b = box.querySelector('#hCum');
+      cross.setAttribute('x1', x(current)); cross.setAttribute('x2', x(current));
+      a.setAttribute('cx', x(current)); a.setAttribute('cy', y(p.own));
+      b.setAttribute('cx', x(current)); b.setAttribute('cy', y(p.cum));
+      [cross, a, b].forEach(function (el) { el.setAttribute('visibility', vis); });
+    }
+    function fromEvent(e) {
+      var rect = box.getBoundingClientRect();
+      var px = (e.clientX - rect.left) * (W / rect.width);
+      show(Math.round((px - m.l - 5) / ((iw - 10) / Math.max(1, n - 1))), true);
+    }
+    box.onpointerdown = fromEvent;
+    box.onpointermove = fromEvent;
+    box.onkeydown = function (e) {
+      if (e.key === 'ArrowLeft' || e.key === 'ArrowRight') {
+        e.preventDefault();
+        show(current + (e.key === 'ArrowLeft' ? -1 : 1), true);
+      }
+    };
+    show(n - 1, false);
+  }
+
+  /* ---------- sets list ---------- */
+  function renderSets() {
+    var all = DATA.sets.map(function (s, i) { return { s: s, i: i }; });
+    var recentFrom = all.length - 10;
+    var q = state.q.trim().toLowerCase();
+    var rows = all.filter(function (o) {
+      var s = o.s, rate = pct(num(s.passed), num(s.passed) + num(s.rejected));
+      if (state.filter === 'pending' && !num(s.pending)) return false;
+      if (state.filter === 'good' && !(rate != null && rate >= 70)) return false;
+      if (state.filter === 'recent' && o.i < recentFrom) return false;
+      return !q || (s.label + ' ' + s.name).toLowerCase().indexOf(q) !== -1;
+    });
+    if (state.newestFirst) rows.reverse();
+
+    var collapsible = state.filter === 'all' && !q && rows.length > PAGE;
+    var shown = collapsible && !state.expanded ? rows.slice(0, PAGE) : rows;
+
+    $('setList').innerHTML = shown.map(function (o) {
+      var s = o.s, rate = pct(num(s.passed), num(s.passed) + num(s.rejected));
+      return '<li class="set"><div class="top"><div class="title"><b>' + esc(s.label) + '</b><span>' + esc(s.name || 'ส่ง ' + s.sent + ' รูป') + '</span></div>' +
+        (rate == null ? '<span class="pct waiting">รอรีวิว</span>' : '<span class="pct num">' + Math.round(rate) + '%</span>') + '</div>' +
+        stackBar(num(s.passed), num(s.rejected), num(s.pending), num(s.sent),
+          'ผ่าน ' + s.passed + ' ไม่ผ่าน ' + s.rejected + ' รอ ' + s.pending) +
+        '<div class="nums"><span>ส่ง <b class="num">' + esc(s.sent) + '</b></span>' +
+        '<span class="p-t">ผ่าน <b class="num">' + esc(s.passed) + '</b></span>' +
+        '<span class="r-t">ไม่ผ่าน <b class="num">' + esc(s.rejected) + '</b></span>' +
+        (num(s.pending) ? '<span class="w-t">รอ <b class="num">' + esc(s.pending) + '</b></span>' : '') +
+        '</div></li>';
+    }).join('') || '<li class="empty">ไม่พบชุดที่ตรงกับเงื่อนไข</li>';
+
+    $('count').textContent = 'แสดง ' + shown.length + ' จาก ' + DATA.sets.length + ' รายการ · % คิดจากรูปที่ตัดสินแล้ว';
+    $('more').hidden = !collapsible;
+    $('more').textContent = state.expanded ? 'ย่อรายการ ↑' : 'แสดงทั้งหมด (อีก ' + (rows.length - PAGE) + ' รายการ) ↓';
+  }
+
+  /* ---------- render all ---------- */
+  function renderAll(d) {
+    DATA = d;
+    renderHeader(d);
+    renderKpis(d);
+    renderLatest(d);
+    renderSales(d);
+    renderChart();
+    renderRejects(d);
+    renderStyles(d);
+    $('setRange').textContent = d.sets.length ? d.sets[0].label + ' – ' + d.sets[d.sets.length - 1].label : '';
+    renderSets();
+    renderPlan(d);
+    $('endNote').textContent = 'ข้อมูล ณ ' + d.updatedAt;
+  }
+
+  /* ---------- controls ---------- */
+  $('theme').addEventListener('click', function () {
+    var next = document.documentElement.getAttribute('data-theme') === 'light' ? 'dark' : 'light';
+    document.documentElement.setAttribute('data-theme', next);
+    document.querySelector('meta[name="theme-color"]').setAttribute('content', next === 'light' ? '#f3f4f8' : '#0f131c');
+    try { localStorage.setItem('ass-theme', next); } catch (e) {}
+  });
+  $('filters').addEventListener('click', function (e) {
+    var b = e.target.closest('button[data-f]');
+    if (!b || !DATA) return;
+    state.filter = b.getAttribute('data-f');
+    state.expanded = false;
+    Array.prototype.forEach.call(this.children, function (c) { c.setAttribute('aria-pressed', c === b ? 'true' : 'false'); });
+    renderSets();
+  });
+  $('q').addEventListener('input', function () { state.q = this.value; if (DATA) renderSets(); });
+  $('sort').addEventListener('click', function () {
+    state.newestFirst = !state.newestFirst;
+    this.textContent = state.newestFirst ? '↓ ล่าสุดก่อน' : '↑ เก่าสุดก่อน';
+    if (DATA) renderSets();
+  });
+  $('more').addEventListener('click', function () {
+    state.expanded = !state.expanded;
+    renderSets();
+    if (!state.expanded) $('sets').scrollIntoView();
+  });
+
+  var lastWidth = 0, timer = null;
+  window.addEventListener('resize', function () {
+    clearTimeout(timer);
+    timer = setTimeout(function () {
+      var w = $('chart').clientWidth;
+      if (DATA && w !== lastWidth) { lastWidth = w; renderChart(); }
+    }, 120);
+  });
+
+  /* ---------- load: data.json first, embedded copy as fallback ---------- */
+  function isValid(d) {
+    return !!(d && d.summary && Array.isArray(d.sets) && d.sales && Array.isArray(d.sales.items) &&
+      d.rejectReasons && Array.isArray(d.rejectReasons.items) && d.styles && Array.isArray(d.styles.items));
+  }
+  function fetchData() {
+    var ctl = window.AbortController ? new AbortController() : null;
+    var t = setTimeout(function () { if (ctl) ctl.abort(); }, 8000);
+    return fetch('./data.json?v=' + Date.now(), { cache: 'no-store', signal: ctl ? ctl.signal : undefined })
+      .then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
+      .then(function (d) { clearTimeout(t); if (!isValid(d)) throw new Error('data.json ไม่ครบโครงสร้าง'); return d; });
+  }
+  function useFallback(err) {
+    console.warn('ใช้ข้อมูลสำรอง:', err);
+    var d = JSON.parse($('fallback-data').textContent);
+    renderAll(d);
+    $('notice').hidden = false;
+    $('notice').textContent = 'โหลด data.json ไม่ได้ กำลังแสดงข้อมูลสำรองที่ฝังไว้ (' + d.updatedAt + ') ข้อมูลอาจไม่ใช่ล่าสุด';
+  }
+
+  var loadedAt = 0;
+  function load() {
+    loadedAt = Date.now();
+    return fetchData()
+      .then(function (d) { renderAll(d); $('notice').hidden = true; })
+      .catch(function (err) { if (DATA) { console.warn(err); return; } useFallback(err); })
+      .then(function () { lastWidth = $('chart').clientWidth; });
+  }
+
+  /* แอปบนหน้าจอโฮมมักค้างหน้าเดิมไว้ กลับมาเปิดใหม่หลัง 5 นาทีให้ดึงข้อมูลอีกรอบ */
+  document.addEventListener('visibilitychange', function () {
+    if (document.visibilityState === 'visible' && Date.now() - loadedAt > 300000) load();
+  });
+
+  load();
+})();
+</script>
+</body>
+</html>

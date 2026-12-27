@@ -1,0 +1,98 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-27 09:15 น. (เวลาไทย)",
+  "summary": {
+    "accepted": 191,
+    "rejected": 145,
+    "inReview": 17,
+    "decided": 336,
+    "totalSubmitted": 353,
+    "acceptanceRate": 56.8,
+    "newTab": 20,
+    "delta": { "since": "23 ธ.ค.", "accepted": 8, "rejected": 4 },
+    "recentDelta": "ตั้งแต่ 23 ธ.ค. ผ่านเพิ่ม 8 / ไม่ผ่านเพิ่ม 4 / ยอดขายรวม 4 ($2.62)",
+    "portfolioNote": "ยืนยันจาก Portfolio All (191) ณ 27 ธ.ค. 2026 (เวลาไทย) | แท็บ New 20 รูป"
+  },
+  "latestUpdate": {
+    "date": "27 ธ.ค. 2026 เวลา 09:15 น.",
+    "headline": "ยังไม่มีผลตัดสินใหม่ แต่ Set 29 เข้ารีวิวแล้ว 15 รูป",
+    "details": [
+      "รอรีวิวรวม 17 รูป: Set 29 จำนวน 15 รูป (s29_03, s29_05, s29_06, s29_07, s29_09, s29_11–s29_20) บวก s27_01 และ s27_04",
+      "ส่วน Set 29 ที่ยังไม่อยู่ในคิวรีวิว: s29_01, s29_02, s29_04, s29_08, s29_10",
+      "แท็บ New เหลือ 20 รูป (รูประบายสี s28_07–s28_11 พักไว้ก่อน อย่าเพิ่ง Submit เพราะความละเอียดยังต่ำ)"
+    ]
+  },
+  "sales": {
+    "totalDownloads": 4,
+    "totalRevenue": 2.62,
+    "items": [
+      { "rank": 1, "code": "set14_15", "title": "Baby Hippo Coloring Page", "amount": 0.99, "tag": "หน้าระบายสี" },
+      { "rank": 2, "code": "set15_16", "title": "Alopecia Areata Scalp Close-up", "amount": 0.33, "tag": "ผิวหนังคลินิก" },
+      { "rank": 3, "code": "set16", "title": "Philippine Tarsier", "amount": 0.99, "tag": "Flow ทดลอง" },
+      { "rank": 4, "code": "set19", "title": "Hoa Mai Blossoms", "amount": 0.31, "tag": "พืช/เทศกาล" }
+    ]
+  },
+  "rejectReasons": {
+    "total": 145,
+    "items": [
+      { "label": "คล้ายภาพที่มีอยู่แล้ว", "count": 83, "key": "similar" },
+      { "label": "คุณภาพไม่ผ่าน", "count": 61, "key": "quality" },
+      { "label": "รับไฟล์ไม่ได้ (X)", "count": 1, "key": "file_error" }
+    ],
+    "note": "X อ่านว่าเป็น set07_08 ที่เคยลง Similar ไว้ — ไม่นับเป็นรูปใหม่"
+  },
+  "styles": {
+    "asOf": "25 ธ.ค.",
+    "items": [
+      { "name": "ฉาก 3D Blender", "stat": "ผ่าน 28/31", "detail": "3D เทศกาล 25/28", "rate": 90.3, "status": "proven" },
+      { "name": "อาหาร/ขนม Flow", "stat": "ผ่าน 54/61", "detail": "เน้นเมนูหายาก + มือทำ", "rate": 88.5, "status": "proven" },
+      { "name": "พืชหายาก Flow", "stat": "ผ่าน 21 ตก 5", "detail": "รีเมก r1 ผ่าน 4/4 · แพตเทิร์นพักไว้", "rate": 80.8, "status": "proven" },
+      { "name": "ภาพผิวหนังคลินิก Flow/Firefly", "stat": "ทำยอดขายที่ 2 แล้ว!", "detail": "ผมร่วงเป็นหย่อม (Alopecia Areata)", "rate": null, "status": "selling" },
+      { "name": "หน้าระบายสี", "stat": "ผ่าน 9 ตก 10", "detail": "ทำยอดขายแรกแล้ว! (ฮิปโปถือลูกโป่ง)", "rate": 47.4, "status": "selling" },
+      { "name": "สัตว์ป่า Flow", "stat": "ล่าสุดโอคาพี Similar", "detail": "เลี่ยงหมวดแม่ล้น", "rate": null, "status": "caution" }
+    ]
+  },
+  "sets": [
+    { "label": "Set 01", "name": "ภาพสมจริง", "sent": 10, "passed": 0, "rejected": 10, "pending": 0 },
+    { "label": "Set 02", "name": "สยองขวัญ + texture", "sent": 10, "passed": 2, "rejected": 8, "pending": 0 },
+    { "label": "Set 03", "name": "ทดสอบซ้ำตอนพลบค่ำ", "sent": 2, "passed": 0, "rejected": 2, "pending": 0 },
+    { "label": "Set 04", "name": "กราฟิก/พาสเทล", "sent": 12, "passed": 1, "rejected": 11, "pending": 0 },
+    { "label": "Set 05", "name": "พาสเทล/สติกเกอร์", "sent": 10, "passed": 2, "rejected": 8, "pending": 0 },
+    { "label": "Set 06", "name": "ควัน/กระดาษ", "sent": 5, "passed": 0, "rejected": 5, "pending": 0 },
+    { "label": "Set 07", "name": "โฮลี/ฝน/ฟ้า + Firefly", "sent": 10, "passed": 1, "rejected": 9, "pending": 0 },
+    { "label": "Set 08", "name": "สติกเกอร์/ทราย + Firefly", "sent": 10, "passed": 5, "rejected": 5, "pending": 0 },
+    { "label": "Set 09", "name": "เทศกาล/ไอโซเมตริก", "sent": 8, "passed": 4, "rejected": 4, "pending": 0 },
+    { "label": "Set 10+10b", "name": "สติกเกอร์/ไอโซ", "sent": 17, "passed": 6, "rejected": 11, "pending": 0 },
+    { "label": "Set 10c", "name": "ภาพจริง + Firefly", "sent": 5, "passed": 2, "rejected": 3, "pending": 0 },
+    { "label": "Set 11", "name": "ภาพจริง/สติกเกอร์", "sent": 11, "passed": 3, "rejected": 8, "pending": 0 },
+    { "label": "Set 12", "name": "สไตล์ใหม่ ส่งครบ 10", "sent": 10, "passed": 7, "rejected": 3, "pending": 0 },
+    { "label": "Set 13", "name": "สิวแก้ม/กราม Firefly", "sent": 2, "passed": 2, "rejected": 0, "pending": 0 },
+    { "label": "Set 14", "name": "สติกเกอร์/Blender/ผิว", "sent": 16, "passed": 9, "rejected": 7, "pending": 0 },
+    { "label": "Set 15", "name": "Blender/แพตเทิร์น/ผิว", "sent": 17, "passed": 13, "rejected": 4, "pending": 0 },
+    { "label": "Set 16", "name": "Flow ภาพจริง ทดลอง", "sent": 5, "passed": 5, "rejected": 0, "pending": 0 },
+    { "label": "Set 17", "name": "เทศกาล/อาหาร/สัตว์", "sent": 15, "passed": 10, "rejected": 5, "pending": 0 },
+    { "label": "รีทราย r1", "name": "27 พ.ย.", "sent": 4, "passed": 2, "rejected": 2, "pending": 0 },
+    { "label": "Set 18", "name": "ขนม/อาหาร + 3D", "sent": 20, "passed": 17, "rejected": 3, "pending": 0 },
+    { "label": "Set 19", "name": "ขนม Tet/สัตว์ทะเล", "sent": 20, "passed": 14, "rejected": 6, "pending": 0 },
+    { "label": "Set 20", "name": "ขนมเทศกาล/พืช", "sent": 12, "passed": 9, "rejected": 3, "pending": 0 },
+    { "label": "Set 21", "name": "ขนมมือทำ/พืชหายาก", "sent": 15, "passed": 10, "rejected": 5, "pending": 0 },
+    { "label": "Set 22", "name": "ขนมเทศกาลหายาก/ทะเล/3D", "sent": 10, "passed": 6, "rejected": 4, "pending": 0 },
+    { "label": "รีเมก r1", "name": "10 ธ.ค.", "sent": 4, "passed": 4, "rejected": 0, "pending": 0 },
+    { "label": "Set 23", "name": "พืชหายาก/ขนม/3D ตรุษจีน", "sent": 10, "passed": 7, "rejected": 3, "pending": 0 },
+    { "label": "Set 24", "name": "ขนมเทศกาล/พืช/3D", "sent": 19, "passed": 16, "rejected": 3, "pending": 0 },
+    { "label": "Set 25", "name": "ขนม/พืช/สัตว์/3D", "sent": 14, "passed": 11, "rejected": 3, "pending": 0 },
+    { "label": "Set 26", "name": "ระบายสี/ขนม/สัตว์/3D", "sent": 15, "passed": 10, "rejected": 5, "pending": 0 },
+    { "label": "Set 27", "name": "ระบายสี/ผิว/3D", "sent": 15, "passed": 9, "rejected": 4, "pending": 2 },
+    { "label": "Set 28", "name": "ผิว/ระบายสี/ขนม/3D", "sent": 5, "passed": 4, "rejected": 1, "pending": 0 },
+    { "label": "Set 29", "name": "", "sent": 15, "passed": 0, "rejected": 0, "pending": 15 }
+  ],
+  "nextPlan": [
+    "ห้ามเจนรูปที่ถูกปฏิเสธเอง รอคำสั่งชัดเจนก่อน (กำชับ 27 พ.ย.)",
+    "ต่อยอด 2 แนวที่ขายได้จริงแล้ว: ภาพผิวหนังคลินิก Flow + หน้าระบายสี (ต้นฉบับ 4K ขึ้นไป)",
+    "สัตว์ป่า Flow: เลิกพอร์ตเทรตสัตว์ในหมวดแม่ล้น (นกอินทรีเกาะกิ่ง/ตัวนิ่ม 20k+)",
+    "Blender 3D: เน้นฉากสถาปัตย์/แท่นบูชา/ลานวัด/โคมไฟ ห้ามปั้นโคลสอัปอาหาร",
+    "อาหาร Flow: เลือกเมนูที่ Adobe มีน้อยก่อนใส่มือ ไม่ทำท่าลอก/ดึง/ยืด",
+    "รีทรายได้แค่ 1 ครั้ง ตก Quality ซ้ำ = เลิกคอนเซปต์นั้น",
+    "พืช: เลี่ยงไม้ประดับทั่วไป ใส่ชื่อสถานที่จริง / เลิกภาพถ่ายสัตว์ทะเลและแพตเทิร์น"
+  ]
+}
