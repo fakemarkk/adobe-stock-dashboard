@@ -1,25 +1,26 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-27 09:15 น. (เวลาไทย)",
+  "updatedAt": "2026-12-29 12:55 น. (เวลาไทย)",
   "summary": {
-    "accepted": 191,
-    "rejected": 145,
-    "inReview": 17,
-    "decided": 336,
-    "totalSubmitted": 353,
-    "acceptanceRate": 56.8,
-    "newTab": 20,
-    "delta": { "since": "23 ธ.ค.", "accepted": 8, "rejected": 4 },
-    "recentDelta": "ตั้งแต่ 23 ธ.ค. ผ่านเพิ่ม 8 / ไม่ผ่านเพิ่ม 4 / ยอดขายรวม 4 ($2.62)",
-    "portfolioNote": "ยืนยันจาก Portfolio All (191) ณ 27 ธ.ค. 2026 (เวลาไทย) | แท็บ New 20 รูป"
+    "accepted": 210,
+    "rejected": 146,
+    "inReview": 27,
+    "decided": 356,
+    "totalSubmitted": 383,
+    "acceptanceRate": 59.0,
+    "newTab": 10,
+    "delta": { "since": "27 ธ.ค.", "accepted": 19, "rejected": 1 },
+    "recentDelta": "ตั้งแต่ 27 ธ.ค. ผ่านเพิ่ม 19 / ไม่ผ่านเพิ่ม 1 / ยอดขายรวม 4 ($2.62)",
+    "portfolioNote": "ยืนยันจาก Portfolio All (210) ณ 29 ธ.ค. 2026 (เวลาไทย) | แท็บ New 10 รูป (Set 30 ส่วนที่เหลือ)"
   },
   "latestUpdate": {
-    "date": "27 ธ.ค. 2026 เวลา 09:15 น.",
-    "headline": "ยังไม่มีผลตัดสินใหม่ แต่ Set 29 เข้ารีวิวแล้ว 15 รูป",
+    "date": "29 ธ.ค. 2026 เวลา 12:55 น.",
+    "headline": "ผ่านเพิ่มรวดเดียว 19 รูป! พอร์ตทะลุ 210 รูป (อัตราผ่านขึ้นเป็น 59.0%)",
     "details": [
-      "รอรีวิวรวม 17 รูป: Set 29 จำนวน 15 รูป (s29_03, s29_05, s29_06, s29_07, s29_09, s29_11–s29_20) บวก s27_01 และ s27_04",
-      "ส่วน Set 29 ที่ยังไม่อยู่ในคิวรีวิว: s29_01, s29_02, s29_04, s29_08, s29_10",
-      "แท็บ New เหลือ 20 รูป (รูประบายสี s28_07–s28_11 พักไว้ก่อน อย่าเพิ่ง Submit เพราะความละเอียดยังต่ำ)"
+      "ผ่านเพิ่ม 19 รูป: Set 29 ผ่าน 14 รูป (ผิวหนังคลินิก 4, อาหาร+มือทำ 5, สถานที่ร้าง 2, สัตว์ป่า 2, ดอกคูน 1) · Set 28 ผ่านเพิ่ม 4 รูป · Set 27 ผ่านเพิ่ม 1 รูป (s27_01)",
+      "ไม่ผ่านเพิ่ม 1 รูป: s29_11.jpg (Macro Pink Hoa Dao ดอกท้อเวียดนาม) ข้อหา Similar content — ตัดทิ้งไม่เจนซ้ำ",
+      "รอรีวิวรวม 27 รูป: Set 30 จำนวน 10 รูป (s30_11–s30_20) · Set 28 จำนวน 11 รูป · Set 29 จำนวน 5 รูป · Set 27 จำนวน 1 รูป (s27_04)",
+      "แท็บ New เหลือ 10 รูป (s30_01–s30_10) รอคุณกด Submit เมื่อพร้อม"
     ]
   },
   "sales": {
@@ -33,9 +34,9 @@
     ]
   },
   "rejectReasons": {
-    "total": 145,
+    "total": 146,
     "items": [
-      { "label": "คล้ายภาพที่มีอยู่แล้ว", "count": 83, "key": "similar" },
+      { "label": "คล้ายภาพที่มีอยู่แล้ว", "count": 84, "key": "similar" },
       { "label": "คุณภาพไม่ผ่าน", "count": 61, "key": "quality" },
       { "label": "รับไฟล์ไม่ได้ (X)", "count": 1, "key": "file_error" }
     ],
@@ -82,9 +83,10 @@
     { "label": "Set 24", "name": "ขนมเทศกาล/พืช/3D", "sent": 19, "passed": 16, "rejected": 3, "pending": 0 },
     { "label": "Set 25", "name": "ขนม/พืช/สัตว์/3D", "sent": 14, "passed": 11, "rejected": 3, "pending": 0 },
     { "label": "Set 26", "name": "ระบายสี/ขนม/สัตว์/3D", "sent": 15, "passed": 10, "rejected": 5, "pending": 0 },
-    { "label": "Set 27", "name": "ระบายสี/ผิว/3D", "sent": 15, "passed": 9, "rejected": 4, "pending": 2 },
-    { "label": "Set 28", "name": "ผิว/ระบายสี/ขนม/3D", "sent": 5, "passed": 4, "rejected": 1, "pending": 0 },
-    { "label": "Set 29", "name": "", "sent": 15, "passed": 0, "rejected": 0, "pending": 15 }
+    { "label": "Set 27", "name": "ระบายสี/ผิว/3D", "sent": 15, "passed": 10, "rejected": 4, "pending": 1 },
+    { "label": "Set 28", "name": "ผิว/ระบายสี/ขนม/3D", "sent": 20, "passed": 8, "rejected": 1, "pending": 11 },
+    { "label": "Set 29", "name": "ผิว/ขนม/สถานที่ร้าง/3D", "sent": 20, "passed": 14, "rejected": 1, "pending": 5 },
+    { "label": "Set 30", "name": "ผิว/ระบายสี/อาหาร/พืช", "sent": 10, "passed": 0, "rejected": 0, "pending": 10 }
   ],
   "nextPlan": [
     "ห้ามเจนรูปที่ถูกปฏิเสธเอง รอคำสั่งชัดเจนก่อน (กำชับ 27 พ.ย.)",
