@@ -1,26 +1,26 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-29 12:55 น. (เวลาไทย)",
+  "updatedAt": "2026-12-31 10:55 น. (เวลาไทย)",
   "summary": {
-    "accepted": 210,
-    "rejected": 146,
-    "inReview": 27,
-    "decided": 356,
-    "totalSubmitted": 383,
-    "acceptanceRate": 59.0,
-    "newTab": 10,
-    "delta": { "since": "27 ธ.ค.", "accepted": 19, "rejected": 1 },
-    "recentDelta": "ตั้งแต่ 27 ธ.ค. ผ่านเพิ่ม 19 / ไม่ผ่านเพิ่ม 1 / ยอดขายรวม 4 ($2.62)",
-    "portfolioNote": "ยืนยันจาก Portfolio All (210) ณ 29 ธ.ค. 2026 (เวลาไทย) | แท็บ New 10 รูป (Set 30 ส่วนที่เหลือ)"
+    "accepted": 222,
+    "rejected": 152,
+    "inReview": 14,
+    "decided": 374,
+    "totalSubmitted": 388,
+    "acceptanceRate": 59.4,
+    "newTab": 5,
+    "delta": { "since": "29 ธ.ค.", "accepted": 12, "rejected": 6 },
+    "recentDelta": "ตั้งแต่ 29 ธ.ค. ผ่านเพิ่ม 12 / ไม่ผ่านเพิ่ม 6 / ยอดขายรวม 4 ($2.62)",
+    "portfolioNote": "ยืนยันจาก Portfolio All (222) ณ 31 ธ.ค. 2026 (เวลาไทย) | แท็บ New 5 รูป (Set 30 ส่วนที่เหลือ)"
   },
   "latestUpdate": {
-    "date": "29 ธ.ค. 2026 เวลา 12:55 น.",
-    "headline": "ผ่านเพิ่มรวดเดียว 19 รูป! พอร์ตทะลุ 210 รูป (อัตราผ่านขึ้นเป็น 59.0%)",
+    "date": "31 ธ.ค. 2026 เวลา 10:55 น.",
+    "headline": "ผ่านเพิ่ม 12 รูป! พอร์ตแตะ 222 รูป (อัตราผ่าน 59.4%) และคิวรอรีวิวเหลือแค่ 14 รูป",
     "details": [
-      "ผ่านเพิ่ม 19 รูป: Set 29 ผ่าน 14 รูป (ผิวหนังคลินิก 4, อาหาร+มือทำ 5, สถานที่ร้าง 2, สัตว์ป่า 2, ดอกคูน 1) · Set 28 ผ่านเพิ่ม 4 รูป · Set 27 ผ่านเพิ่ม 1 รูป (s27_01)",
-      "ไม่ผ่านเพิ่ม 1 รูป: s29_11.jpg (Macro Pink Hoa Dao ดอกท้อเวียดนาม) ข้อหา Similar content — ตัดทิ้งไม่เจนซ้ำ",
-      "รอรีวิวรวม 27 รูป: Set 30 จำนวน 10 รูป (s30_11–s30_20) · Set 28 จำนวน 11 รูป · Set 29 จำนวน 5 รูป · Set 27 จำนวน 1 รูป (s27_04)",
-      "แท็บ New เหลือ 10 รูป (s30_01–s30_10) รอคุณกด Submit เมื่อพร้อม"
+      "ผ่านเพิ่ม 12 รูป: Set 28 ผ่านเพิ่ม 7 รูป (รวม 15/18) · Set 30 ผ่านชุดแรก 5 รูป (s30_05 นุมอันซอม, s30_14 ตะลิงปลิง, s30_16 มะตูม, s30_17 กระดังงา, s30_19 ระบายสีแมวสงกรานต์)",
+      "ไม่ผ่านเพิ่ม 6 รูป (4 Similar / 2 Quality): s30_20 ห้องสมุดร้าง (Quality), s30_18 ระบายสีเต่า (Quality), s29_13 ดอกจำปา (Similar), s29_01 ผมร่วงแนวหน้าผาก (Similar), s28_13 ดังโงะซากุระ (Similar), s28_10 ระบายสีโคอาล่า (Similar) — ไม่เจนซ้ำเอง",
+      "รอรีวิวลดเหลือ 14 รูป: Set 30 จำนวน 8 รูป · Set 29 จำนวน 3 รูป (3D) · Set 28 จำนวน 2 รูป · Set 27 จำนวน 1 รูป (s27_04)",
+      "แท็บ New เหลือ 5 รูป (Set 30: s30_01–04, s30_06) รอคุณกด Submit เมื่อพร้อม"
     ]
   },
   "sales": {
@@ -34,10 +34,10 @@
     ]
   },
   "rejectReasons": {
-    "total": 146,
+    "total": 152,
     "items": [
-      { "label": "คล้ายภาพที่มีอยู่แล้ว", "count": 84, "key": "similar" },
-      { "label": "คุณภาพไม่ผ่าน", "count": 61, "key": "quality" },
+      { "label": "คล้ายภาพที่มีอยู่แล้ว", "count": 88, "key": "similar" },
+      { "label": "คุณภาพไม่ผ่าน", "count": 63, "key": "quality" },
       { "label": "รับไฟล์ไม่ได้ (X)", "count": 1, "key": "file_error" }
     ],
     "note": "X อ่านว่าเป็น set07_08 ที่เคยลง Similar ไว้ — ไม่นับเป็นรูปใหม่"
@@ -84,9 +84,9 @@
     { "label": "Set 25", "name": "ขนม/พืช/สัตว์/3D", "sent": 14, "passed": 11, "rejected": 3, "pending": 0 },
     { "label": "Set 26", "name": "ระบายสี/ขนม/สัตว์/3D", "sent": 15, "passed": 10, "rejected": 5, "pending": 0 },
     { "label": "Set 27", "name": "ระบายสี/ผิว/3D", "sent": 15, "passed": 10, "rejected": 4, "pending": 1 },
-    { "label": "Set 28", "name": "ผิว/ระบายสี/ขนม/3D", "sent": 20, "passed": 8, "rejected": 1, "pending": 11 },
-    { "label": "Set 29", "name": "ผิว/ขนม/สถานที่ร้าง/3D", "sent": 20, "passed": 14, "rejected": 1, "pending": 5 },
-    { "label": "Set 30", "name": "ผิว/ระบายสี/อาหาร/พืช", "sent": 10, "passed": 0, "rejected": 0, "pending": 10 }
+    { "label": "Set 28", "name": "ผิว/ระบายสี/ขนม/3D", "sent": 20, "passed": 15, "rejected": 3, "pending": 2 },
+    { "label": "Set 29", "name": "ผิว/ขนม/สถานที่ร้าง/3D", "sent": 20, "passed": 14, "rejected": 3, "pending": 3 },
+    { "label": "Set 30", "name": "ผิว/ระบายสี/อาหาร/พืช", "sent": 15, "passed": 5, "rejected": 2, "pending": 8 }
   ],
   "nextPlan": [
     "ห้ามเจนรูปที่ถูกปฏิเสธเอง รอคำสั่งชัดเจนก่อน (กำชับ 27 พ.ย.)",
